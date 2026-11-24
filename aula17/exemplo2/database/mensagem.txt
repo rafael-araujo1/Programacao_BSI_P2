@@ -1,0 +1,4 @@
+Olá, mundo!
+Aprendendo arquivos em C.
+Seu nome é fael araújo
+

@@ -1,0 +1,5 @@
+[ALUNO]
+
+- Nome: Fael
+- Idade: 20
+- Nota: 8.40
