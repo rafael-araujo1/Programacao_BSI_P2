@@ -1,0 +1,8 @@
+Quantidade total de estudantes : 4
+Media geral                    : 6.75
+Maior media                    : 8.50 (Matricula: 2026001)
+Menor media                    : 4.50 (Matricula: 2026003)
+Estudantes aprovados           : 2
+Estudantes em recuperacao      : 1
+Estudantes reprovados          : 1
+Percentual de aprovacao        : 50.00%
